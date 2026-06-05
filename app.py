@@ -35,7 +35,7 @@ if st.button("Generate Response"):
             genai.configure(api_key=api_key)
 
             model = genai.GenerativeModel(
-                "gemini-1.5-flash"
+                "gemini-2.0-flash"
             )
 
             response = model.generate_content(
